@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delly Yusar Akbar — Web Developer</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#f7f4ec',
+        ink: '#1a1a18',
+        forest: '#1d4d33',
+        brick: '#b3402a',
+      },
+      fontFamily: {
+        serif: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['Archivo', 'ui-sans-serif', 'system-ui'],
+        mono: ['"Archivo Mono"', 'monospace'],
+      }
+    }
+  }
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Archivo+Mono&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; }
+  .work-row { transition: background-color .15s ease; }
+  .work-row:hover { background-color: rgba(26,26,24,.04); }
+  .work-row:hover .work-arrow { transform: translate(4px,-4px); }
+  .work-arrow { display:inline-block; transition: transform .15s ease; }
+</style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+
+<!-- ===== NAV ===== -->
+<header class="border-b-2 border-ink sticky top-0 bg-paper z-50">
+  <nav class="max-w-5xl mx-auto flex items-center justify-between px-4 h-14">
+    <a href="#" class="font-serif font-semibold text-lg">DYA<span class="text-brick">.</span></a>
+    <div class="flex items-center gap-6 text-sm font-medium">
+      <a href="#work" class="hidden sm:inline hover:text-forest">Work</a>
+      <a href="#about" class="hidden sm:inline hover:text-forest">About</a>
+      <a href="mailto:halo@dellyyusar.id" class="px-3 py-1.5 border-2 border-ink hover:bg-ink hover:text-paper transition-colors">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== INTRO ===== -->
+<section class="max-w-5xl mx-auto px-4 pt-16 pb-14 md:pt-24 md:pb-20">
+  <p class="font-mono text-xs text-brick mb-6 flex items-center gap-2">
+    <span class="inline-block w-2 h-2 rounded-full bg-green-600 animate-pulse"></span>
+    OPEN FOR REMOTE OPPORTUNITIES
+  </p>
+  <h1 class="font-serif font-semibold text-5xl sm:text-6xl md:text-7xl leading-[1.02] uppercase">
+    Let's build<br><span class="text-forest">remarkable.</span>
+  </h1>
+  <p class="mt-6 max-w-xl text-ink/70 leading-relaxed">
+    Looking for a full-stack web developer with hands-on IoT experience?
+    I'm Delly Yusar Akbar — available for remote opportunities worldwide.
+    Let's create something exceptional together.
+  </p>
+  <div class="mt-8 flex flex-wrap gap-3">
+    <a href="mailto:halo@dellyyusar.id" class="px-5 py-3 bg-ink text-paper font-medium hover:bg-forest transition-colors">Get in touch</a>
+    <a href="#work" class="px-5 py-3 border-2 border-ink font-medium hover:bg-ink hover:text-paper transition-colors">View my work</a>
+  </div>
+</section>
+
+<!-- ===== WORK ===== -->
+<section id="work" class="max-w-5xl mx-auto px-4 pb-16 md:pb-24">
+  <div class="flex items-baseline justify-between mb-2">
+    <h2 class="font-serif text-2xl md:text-3xl font-semibold">Selected work</h2>
+    <p class="font-mono text-xs text-ink/50">2024 — 2025</p>
+  </div>
+
+  <div class="border-t-2 border-ink divide-y divide-ink/15">
+
+    <!-- 01 -->
+    <a href="#" class="work-row grid grid-cols-12 items-baseline gap-x-4 py-6 -mx-4 px-4">
+      <span class="font-mono text-xs text-ink/40 col-span-2 sm:col-span-1">01</span>
+      <div class="col-span-10 sm:col-span-6">
+        <h3 class="font-serif text-xl font-semibold leading-snug">LoRa Power Monitoring System</h3>
+        <p class="text-sm text-ink/60 mt-1">Current/voltage sensors on ESP32 nodes transmit over LoRa to a gateway, feeding a power-usage dashboard — daily charts, overload alerts, and monthly reports.</p>
+        <p class="font-mono text-xs text-ink/40 mt-2">Laravel · MySQL · C (ESP32)</p>
+      </div>
+      <span class="hidden sm:block col-span-3 text-sm text-ink/50">IoT system</span>
+      <span class="hidden sm:block col-span-1 text-sm text-ink/50">2025</span>
+      <span class="hidden sm:block col-span-1 text-right"><span class="work-arrow">↗</span></span>
+    </a>
+
+    <!-- 02 -->
+    <a href="#" class="work-row grid grid-cols-12 items-baseline gap-x-4 py-6 -mx-4 px-4">
+      <span class="font-mono text-xs text-ink/40 col-span-2 sm:col-span-1">02</span>
+      <div class="col-span-10 sm:col-span-6">
+        <h3 class="font-serif text-xl font-semibold leading-snug">Pademawu District Website</h3>
+        <p class="text-sm text-ink/60 mt-1">Official district website — regional profile, administrative services, and activity news, updatable by staff through an admin panel.</p>
+        <p class="font-mono text-xs text-ink/40 mt-2">Laravel · MySQL</p>
+      </div>
+      <span class="hidden sm:block col-span-3 text-sm text-ink/50">Government site</span>
+      <span class="hidden sm:block col-span-1 text-sm text-ink/50">2024</span>
+      <span class="hidden sm:block col-span-1 text-right"><span class="work-arrow">↗</span></span>
+    </a>
+
+    <!-- 03 -->
+    <a href="#" class="work-row grid grid-cols-12 items-baseline gap-x-4 py-6 -mx-4 px-4">
+      <span class="font-mono text-xs text-ink/40 col-span-2 sm:col-span-1">03</span>
+      <div class="col-span-10 sm:col-span-6">
+        <h3 class="font-serif text-xl font-semibold leading-snug">Pamekasan Transportation Agency Website</h3>
+        <p class="text-sm text-ink/60 mt-1">Information portal for the transportation agency — service announcements, schedules, and activity publications with content management split per division.</p>
+        <p class="font-mono text-xs text-ink/40 mt-2">PHP · MySQL · WordPress</p>
+      </div>
+      <span class="hidden sm:block col-span-3 text-sm text-ink/50">Government site</span>
+      <span class="hidden sm:block col-span-1 text-sm text-ink/50">2024</span>
+      <span class="hidden sm:block col-span-1 text-right"><span class="work-arrow">↗</span></span>
+    </a>
+
+    <!-- 04 -->
+    <a href="#" class="work-row grid grid-cols-12 items-baseline gap-x-4 py-6 -mx-4 px-4">
+      <span class="font-mono text-xs text-ink/40 col-span-2 sm:col-span-1">04</span>
+      <div class="col-span-10 sm:col-span-6">
+        <h3 class="font-serif text-xl font-semibold leading-snug">Web Controller for Flash Warning Lights</h3>
+        <p class="text-sm text-ink/60 mt-1">Web panel to control blink patterns, operating schedules, and status of warning lights at intersections — ESP32 as the controller, PHP as the interface.</p>
+        <p class="font-mono text-xs text-ink/40 mt-2">PHP · C (ESP32)</p>
+      </div>
+      <span class="hidden sm:block col-span-3 text-sm text-ink/50">IoT system</span>
+      <span class="hidden sm:block col-span-1 text-sm text-ink/50">2025</span>
+      <span class="hidden sm:block col-span-1 text-right"><span class="work-arrow">↗</span></span>
+    </a>
+
+    <!-- 05 -->
+    <a href="#" class="work-row grid grid-cols-12 items-baseline gap-x-4 py-6 -mx-4 px-4">
+      <span class="font-mono text-xs text-ink/40 col-span-2 sm:col-span-1">05</span>
+      <div class="col-span-10 sm:col-span-6">
+        <h3 class="font-serif text-xl font-semibold leading-snug">Customer Reply Bot</h3>
+        <p class="text-sm text-ink/60 mt-1">Automated reply bot for customer messages — triage flow, response templates, and admin escalation built as n8n workflows.</p>
+        <p class="font-mono text-xs text-ink/40 mt-2">n8n</p>
+      </div>
+      <span class="hidden sm:block col-span-3 text-sm text-ink/50">Automation</span>
+      <span class="hidden sm:block col-span-1 text-sm text-ink/50">2025</span>
+      <span class="hidden sm:block col-span-1 text-right"><span class="work-arrow">↗</span></span>
+    </a>
+
+    <!-- 06 -->
+    <a href="#" class="work-row grid grid-cols-12 items-baseline gap-x-4 py-6 -mx-4 px-4">
+      <span class="font-mono text-xs text-ink/40 col-span-2 sm:col-span-1">06</span>
+      <div class="col-span-10 sm:col-span-6">
+        <h3 class="font-serif text-xl font-semibold leading-snug">News Portal</h3>
+        <p class="text-sm text-ink/60 mt-1">News site with a Golang API, React frontend, and editorial panel — categories, article search, and publishing workflow.</p>
+        <p class="font-mono text-xs text-ink/40 mt-2">React · Golang · PostgreSQL · Tailwind</p>
+      </div>
+      <span class="hidden sm:block col-span-3 text-sm text-ink/50">Web app</span>
+      <span class="hidden sm:block col-span-1 text-sm text-ink/50">2025</span>
+      <span class="hidden sm:block col-span-1 text-right"><span class="work-arrow">↗</span></span>
+    </a>
+
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="border-y-2 border-ink bg-forest text-paper">
+  <div class="max-w-5xl mx-auto px-4 py-16 md:py-20 grid md:grid-cols-12 gap-10">
+    <div class="md:col-span-4">
+      <h2 class="font-serif text-2xl md:text-3xl font-semibold">How I work</h2>
+    </div>
+    <div class="md:col-span-8 grid sm:grid-cols-3 gap-8 text-sm leading-relaxed">
+      <div class="border-t-2 border-paper/30 pt-4">
+        <p class="font-semibold mb-1">01 — Listen first.</p>
+        <p class="text-paper/70">We map who does what before any code is written.</p>
+      </div>
+      <div class="border-t-2 border-paper/30 pt-4">
+        <p class="font-semibold mb-1">02 — Keep it boring.</p>
+        <p class="text-paper/70">Mainstream stack your own team can maintain later.</p>
+      </div>
+      <div class="border-t-2 border-paper/30 pt-4">
+        <p class="font-semibold mb-1">03 — Hand it over.</p>
+        <p class="text-paper/70">You get a short guide and full control after delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<footer class="max-w-5xl mx-auto px-4 py-16 md:py-20">
+  <p class="font-mono text-xs text-brick mb-4">contact</p>
+  <h2 class="font-serif text-3xl md:text-4xl font-semibold leading-tight max-w-2xl">
+    Let's work together.
+  </h2>
+  <div class="mt-6 flex flex-wrap gap-3">
+    <a href="mailto:halo@dellyyusar.id" class="px-5 py-3 bg-ink text-paper font-medium hover:bg-forest transition-colors">halo@dellyyusar.id</a>
+    <a href="https://wa.me/6281234567890" class="px-5 py-3 border-2 border-ink font-medium hover:bg-ink hover:text-paper transition-colors">WhatsApp</a>
+  </div>
+  <div class="mt-14 pt-6 border-t border-ink/20 text-xs text-ink/50">
+    <span>© 2025 Delly Yusar Akbar</span>
+  </div>
+</footer>
+
+</body>
+</html>
